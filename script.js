@@ -263,7 +263,18 @@ document.addEventListener("DOMContentLoaded", function () {
         "writing-19.html": ["letter", "love", "confusion", "pain", "feelings", "attachment", "attraction", "letting-go"],
     };
 
-
+"writing-22.html": [
+    "reflection",
+    "love",
+    "christmas",
+    "relationship",
+    "romance",
+    "miracle",
+    "unexpected",
+    "feelings",
+    "affection"
+],
+    
     let activeFilter = "all";
 
 
