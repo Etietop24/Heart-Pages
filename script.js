@@ -166,7 +166,10 @@ function giveMeAWhisper() {
     "writing-15.html",
     "writing-16.html",
     "writing-17.html",
-    "writing-18.html"
+    "writing-18.html",
+"writing-19.html",
+"writing-20.html",
+"writing-22.html"
 ];
 
    
